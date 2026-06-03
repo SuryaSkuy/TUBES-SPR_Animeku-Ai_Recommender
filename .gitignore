@@ -1,0 +1,12 @@
+# Virtual Environment
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database Lokal (Opsional, tapi praktik terbaiknya tidak diunggah)
+db.sqlite3
+
+# File AI Raksasa (WAJIB DIABAIKAN KARENA > 100MB)
+ai_models/similarity_matrix.pkl
